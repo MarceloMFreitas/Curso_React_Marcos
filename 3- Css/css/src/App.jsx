@@ -24,7 +24,7 @@ function App() {
 
       {/* CSS Local Exemplo.css */}
       <Exemplo />
-
+        
       {/* Formatação com classe do App.css*/}
       <h1 className='titulo'>Formatação com Classe</h1>
 
